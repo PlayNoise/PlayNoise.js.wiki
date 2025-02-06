@@ -1,4 +1,4 @@
-# Google Summer of Code (GSoC) Project Ideas
+# Google Summer of Code (GSoC) 2025 Project Ideas
 
 Welcome to the **Google Summer of Code (GSoC) Project Ideas** wiki! Here you will find a list of ideas for potential projects that you can work on as part of your participation in GSoC. These ideas range from enhancing existing features, implementing new functionality, improving performance, and expanding the reach of the project.
 
@@ -7,15 +7,16 @@ Feel free to explore the ideas, ask questions, and contribute your own ideas!
 ## Table of Contents
 - [Introduction](#introduction)
 - [Project Ideas](#project-ideas)
-  - [Idea 1: Send Real time updates to the DOM](#send-realtime-updates-to-the-DOM)
+  - [Idea 1: Send Real-Time Updates to the DOM](#idea-1-send-real-time-updates-to-the-dom)
   - [Idea 2: Real-Time Audio Visualizer](#idea-2-real-time-audio-visualizer)
 - [How to Apply](#how-to-apply)
 - [Resources](#resources)
 
+---
 
 ## Project Ideas
 
-### Idea 1: Send Real time updates to the DOM
+### Idea 1: Send Real-Time Updates to the DOM
 **Objective**: Enhance the current speech and note encoder to provide live progress updates to the DOM. The encoder will process audio files in the background using Web Workers and send real-time updates to the UI.
 
 **Description**:
@@ -24,13 +25,13 @@ Feel free to explore the ideas, ask questions, and contribute your own ideas!
 - Add a playback speed control to adjust the tempo of the audio.
 - Build a visual equalizer that adjusts in real-time based on the audio being played.
 
-#### Resources [Send Real time updates to the DOM](https://github.com/PlayNoise/PlayNoise.js/issues/18)
+**Issues**: [Send Real-Time Updates to the DOM](https://github.com/PlayNoise/PlayNoise.js/issues/18)
 
-**Skills Required**: JavaScript, HTML5, Web Audio API, CSS
-**size**: Large
-**time**: 350 hours
+**Skills Required**: JavaScript, HTML5, Web Audio API, CSS  
+**Size**: Large  
+**Time**: 350 hours  
 
-**Potential Mentors**: @forchapeatl - forchapearl1@gmail.com, @tildares - mathildaudufo@gmail.com 
+**Potential Mentors**: @forchapeatl - forchapearl1@gmail.com, @tildares - mathildaudufo@gmail.com  
 
 ---
 
@@ -43,11 +44,11 @@ Feel free to explore the ideas, ask questions, and contribute your own ideas!
 - Implement different visualization modes such as waveform, frequency bars, or a circular display.
 - The visualizer should be able to work seamlessly with both live audio streams and pre-recorded audio.
 
-**Skills Required**: JavaScript, Web Audio API, Canvas API, CSS
+**Skills Required**: JavaScript, Web Audio API, Canvas API, CSS  
 
-#### resources [creating a visializer](https://github.com/PlayNoise/PlayNoise.js/issues/11)
+**Issues**: [Creating a Visualizer](https://github.com/PlayNoise/PlayNoise.js/issues/11)  
 
-**Potential Mentors**: @forchapeatl - forchapearl1@gmail.com, @tildares - mathildaudufo@gmail.com 
+**Potential Mentors**: @forchapeatl - forchapearl1@gmail.com, @tildares - mathildaudufo@gmail.com  
 
 ---
 
@@ -63,6 +64,8 @@ Interested in working on one of the above project ideas? Here's how to apply:
 4. Submit your application via the **Google Summer of Code portal**.
 
 We look forward to seeing your ideas!
+
+---
 
 ## Resources
 
