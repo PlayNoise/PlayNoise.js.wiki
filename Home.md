@@ -7,24 +7,16 @@ Feel free to explore the ideas, ask questions, and contribute your own ideas!
 ## Table of Contents
 - [Introduction](#introduction)
 - [Project Ideas](#project-ideas)
-  - [Idea 1: Audio Player Enhancement](#idea-1-audio-player-enhancement)
-  - [Idea 2: 3D Audio Panner](#idea-2-3d-audio-panner)
-  - [Idea 3: Real-Time Audio Visualizer](#idea-3-real-time-audio-visualizer)
-  - [Idea 4: MIDI Integration](#idea-4-midi-integration)
-  - [Idea 5: Audio Filters and Effects](#idea-5-audio-filters-and-effects)
+  - [Idea 1: Send Real time updates to the DOM](#send-realtime-updates-to-the-DOM)
+  - [Idea 2: Real-Time Audio Visualizer](#idea-2-real-time-audio-visualizer)
 - [How to Apply](#how-to-apply)
 - [Resources](#resources)
 
-## Introduction
-
-The Google Summer of Code (GSoC) is a global program sponsored by Google, which offers stipends to university students to work on open-source projects during the summer. As part of this program, you can work on contributing to our project, and here are some of the exciting ideas for potential projects!
-
-Before diving into the ideas, please check the [organization’s main page](link-to-organization-repository) for more details and to get familiar with the project's goals and guidelines.
 
 ## Project Ideas
 
-### Idea 1: Audio Player Enhancement
-**Objective**: Enhance the current audio player with features like multiple audio formats support, playback speed adjustment, and a visual equalizer.
+### Idea 1: Send Real time updates to the DOM
+**Objective**: Enhance the current speech and note encoder to provide live progress updates to the DOM. The encoder will process audio files in the background using Web Workers and send real-time updates to the UI.
 
 **Description**:
 - The current audio player supports basic playback features. However, it lacks some advanced features that can enhance the user experience.
@@ -32,27 +24,17 @@ Before diving into the ideas, please check the [organization’s main page](link
 - Add a playback speed control to adjust the tempo of the audio.
 - Build a visual equalizer that adjusts in real-time based on the audio being played.
 
+#### Resources [Send Real time updates to the DOM](https://github.com/PlayNoise/PlayNoise.js/issues/18)
+
 **Skills Required**: JavaScript, HTML5, Web Audio API, CSS
+**size**: Large
+**time**: 350 hours
 
-**Potential Mentors**: [Mentor 1 Name], [Mentor 2 Name]
-
----
-
-### Idea 2: 3D Audio Panner
-**Objective**: Implement a 3D panner for spatial audio in the audio system.
-
-**Description**:
-- A 3D panner is an essential tool for positioning sound sources in a 3D space. This allows for immersive audio experiences, where sound sources can be positioned in 3D space (left-right, up-down, front-back).
-- Use the **Web Audio API** to create a **PannerNode** and allow dynamic placement of sound sources.
-- The goal is to implement a 3D audio panning system where the user can place sounds at any given position in 3D space, and the audio will be spatially rendered.
-
-**Skills Required**: JavaScript, Web Audio API, 3D concepts
-
-**Potential Mentors**: [Mentor 1 Name], [Mentor 2 Name]
+**Potential Mentors**: @forchapeatl - forchapearl1@gmail.com, @tildares - mathildaudufo@gmail.com 
 
 ---
 
-### Idea 3: Real-Time Audio Visualizer
+### Idea 2: Real-Time Audio Visualizer
 **Objective**: Build a real-time audio visualizer to display the audio waveform or frequency spectrum.
 
 **Description**:
@@ -63,35 +45,9 @@ Before diving into the ideas, please check the [organization’s main page](link
 
 **Skills Required**: JavaScript, Web Audio API, Canvas API, CSS
 
-**Potential Mentors**: [Mentor 1 Name], [Mentor 2 Name]
+#### resources [creating a visializer](https://github.com/PlayNoise/PlayNoise.js/issues/11)
 
----
-
-### Idea 4: MIDI Integration
-**Objective**: Add support for MIDI input and output to the audio system.
-
-**Description**:
-- MIDI (Musical Instrument Digital Interface) is a standard for communicating musical performance data between instruments and devices.
-- The task would involve adding the ability to play back MIDI files, handle MIDI events, and map them to audio synthesis in the system.
-- Implement support for sending and receiving MIDI signals and converting them to sound using the synthesizer.
-
-**Skills Required**: JavaScript, MIDI protocols, Web Audio API, Audio Synthesis
-
-**Potential Mentors**: [Mentor 1 Name], [Mentor 2 Name]
-
----
-
-### Idea 5: Audio Filters and Effects
-**Objective**: Implement and apply various audio effects such as reverb, delay, and distortion.
-
-**Description**:
-- Implement an array of audio effects (e.g., **reverb**, **distortion**, **delay**) that can be applied to synthesized audio or user-uploaded tracks.
-- Use the **BiquadFilterNode** and **GainNode** from the Web Audio API to create these effects.
-- Allow users to dynamically apply and adjust these effects using a control panel.
-
-**Skills Required**: JavaScript, Web Audio API, DSP (Digital Signal Processing)
-
-**Potential Mentors**: [Mentor 1 Name], [Mentor 2 Name]
+**Potential Mentors**: @forchapeatl - forchapearl1@gmail.com, @tildares - mathildaudufo@gmail.com 
 
 ---
 
