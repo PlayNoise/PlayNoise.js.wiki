@@ -53,6 +53,11 @@ Feel free to explore the ideas, ask questions, and contribute your own ideas!
 ---
 
 ## How to Apply
+Please read GSoC intructions:
+
+- [GSoC FAQ](https://developers.google.com/open-source/gsoc/faq) 
+- [Google's instructions for participating](https://summerofcode.withgoogle.com/). 
+- [PlayNoise Instructions for contributors](contributor-guidance.md)
 
 Interested in working on one of the above project ideas? Here's how to apply:
 1. **Fork** the repository and explore the code.
@@ -62,6 +67,7 @@ Interested in working on one of the above project ideas? Here's how to apply:
    - A timeline for your project.
    - Any challenges you anticipate and how you plan to overcome them.
 4. Submit your application via the **Google Summer of Code portal**.
+5. Here is an [example proposal](https://publiclab.org/notes/forcha/04-05-2022/gsoc-proposal-full-screen-ui-and-video-upload)
 
 We look forward to seeing your ideas!
 
