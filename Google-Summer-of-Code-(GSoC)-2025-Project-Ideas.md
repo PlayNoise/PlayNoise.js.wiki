@@ -57,7 +57,7 @@ Please read GSoC intructions:
 
 - [GSoC FAQ](https://developers.google.com/open-source/gsoc/faq) 
 - [Google's instructions for participating](https://summerofcode.withgoogle.com/). 
-- [PlayNoise Instructions for contributors](contributor-guidance.md)
+- [PlayNoise Instructions for contributors](https://github.com/PlayNoise/gsoc/blob/main/contributor-guidance.md)
 
 Interested in working on one of the above project ideas? Here's how to apply:
 1. **Fork** the repository and explore the code.
