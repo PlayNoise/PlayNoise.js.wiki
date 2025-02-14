@@ -7,8 +7,8 @@ Feel free to explore the ideas, ask questions, and contribute your own ideas!
 ## Table of Contents
 - [Introduction](#introduction)
 - [Project Ideas](#project-ideas)
-  - [Idea 1: Send Real-Time Updates to the DOM](#idea-1-send-real-time-updates-to-the-dom)
-  - [Idea 2: Real-Time Audio Visualizer](#idea-2-real-time-audio-visualizer)
+  - [Idea 1: Send Real-Time Encoder Updates to the DOM](#idea-1-send-real-time-encoder-updates-to-the-dom)
+  - [Idea 2: Real-Time Audio Playback Visualizer](#idea-2-real-time-audio-playback-visualizer)
 - [How to Apply](#how-to-apply)
 - [Resources](#resources)
 
@@ -16,7 +16,7 @@ Feel free to explore the ideas, ask questions, and contribute your own ideas!
 
 ## Project Ideas
 
-### Idea 1: Send Real-Time Updates to the DOM
+### Idea 1: Send Real-Time Encoder Updates to the DOM
 **Objective**: Enhance the current speech and note encoder to provide live progress updates to the DOM. The encoder will process audio files in the background using Web Workers and send real-time updates to the UI.
 
 **Description**:
@@ -37,8 +37,8 @@ The issue is about sending real-time updates from the encoder and `processAudioD
 
 ---
 
-### Idea 2: Real-Time Audio Visualizer
-**Objective**: Build a real-time audio visualizer to display the audio waveform or frequency spectrum.
+### Idea 2: Real-Time Audio Playback Visualizer
+**Objective**: Build a real-time audio playback visualizer to display the audio waveform or frequency spectrum.
 
 **Description**:
 - Create an audio visualizer that dynamically updates in real-time as the audio plays.
@@ -47,8 +47,10 @@ The issue is about sending real-time updates from the encoder and `processAudioD
 - The visualizer should be able to work seamlessly with both live audio streams and pre-recorded audio.
 
 **Skills Required**: JavaScript, Web Audio API, Canvas API, CSS  
-
 **Issues**: [Creating a Visualizer](https://github.com/PlayNoise/PlayNoise.js/issues/11)  
+
+**Size**: Large  
+**Time**: 350 hours  
 
 **Potential Mentors**: @forchapeatl - forchapearl1@gmail.com, @TildaDares - mathildaudufo@gmail.com  
 
