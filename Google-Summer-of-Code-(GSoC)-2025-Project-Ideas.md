@@ -20,10 +20,12 @@ Feel free to explore the ideas, ask questions, and contribute your own ideas!
 **Objective**: Enhance the current speech and note encoder to provide live progress updates to the DOM. The encoder will process audio files in the background using Web Workers and send real-time updates to the UI.
 
 **Description**:
-- The current audio player supports basic playback features. However, it lacks some advanced features that can enhance the user experience.
-- Implement support for additional audio formats like OGG, FLAC, and ALAC.
-- Add a playback speed control to adjust the tempo of the audio.
-- Build a visual equalizer that adjusts in real-time based on the audio being played.
+- Currently PN logs progress updates on the console . It does not send progress updates back to the DOM .
+The issue is about sending real-time updates from the encoder and `processAudioData` to the DOM, so that users can see live information as the audio data is being processed. This could include visual updates such as displaying waveform data, showing progress bars, or other relevant information while audio is being encoded or processed.
+
+- Use Web Workers or `setInterval/requestAnimationFrame` to periodically send updates from the audio encoder and `processAudioData` to the DOM.
+- Implement a mechanism to update the DOM (e.g., updating a progress bar or visualizing the waveform) based on real-time data from the audio processing pipeline..
+- Use `Web Audio` API (if needed) or custom functions to generate audio data and send updates to the UI as the audio data is processed..
 
 **Issues**: [Send Real-Time Updates to the DOM](https://github.com/PlayNoise/PlayNoise.js/issues/18)
 
@@ -31,7 +33,7 @@ Feel free to explore the ideas, ask questions, and contribute your own ideas!
 **Size**: Large  
 **Time**: 350 hours  
 
-**Potential Mentors**: @forchapeatl - forchapearl1@gmail.com, @tildares - mathildaudufo@gmail.com  
+**Potential Mentors**: @forchapeatl - forchapearl1@gmail.com, @TildaDares - mathildaudufo@gmail.com  
 
 ---
 
@@ -48,7 +50,7 @@ Feel free to explore the ideas, ask questions, and contribute your own ideas!
 
 **Issues**: [Creating a Visualizer](https://github.com/PlayNoise/PlayNoise.js/issues/11)  
 
-**Potential Mentors**: @forchapeatl - forchapearl1@gmail.com, @tildares - mathildaudufo@gmail.com  
+**Potential Mentors**: @forchapeatl - forchapearl1@gmail.com, @TildaDares - mathildaudufo@gmail.com  
 
 ---
 
